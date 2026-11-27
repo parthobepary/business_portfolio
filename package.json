@@ -4,11 +4,12 @@
   "type": "module",
   "scripts": {
     "dev": "nuxt dev",
-    "build": "nuxt build",
-    "generate": "nuxt generate",
+    "build": "npm run seo:files && nuxt build",
+    "generate": "npm run seo:files && nuxt generate",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
-    "typecheck": "nuxt typecheck"
+    "typecheck": "nuxt typecheck",
+    "seo:files": "node scripts/seo-files.mjs"
   },
   "dependencies": {
     "@vueuse/core": "^13.9.0",

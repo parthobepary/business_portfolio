@@ -16,7 +16,7 @@ export interface SocialLink {
  *   NUXT_PUBLIC_SITE_URL=https://your-domain.com npm run generate
  */
 /** Fallback only — the real value comes from runtimeConfig.public.siteUrl. */
-export const defaultSiteUrl = 'https://parthobepary.github.io/business_portfolio'
+export const defaultSiteUrl = 'https://businesspartho.vercel.app'
 
 export const site = {
   name: 'Partho Bepary',

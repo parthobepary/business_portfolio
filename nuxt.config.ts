@@ -17,7 +17,7 @@ export default defineNuxtConfig({
     public: {
       // Override at build time:
       //   NUXT_PUBLIC_SITE_URL=https://your-domain.com npm run generate
-      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://parthobepary.github.io/business_portfolio',
+      siteUrl: process.env.NUXT_PUBLIC_SITE_URL || 'https://businesspartho.vercel.app',
     },
   },
 

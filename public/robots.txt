@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://parthobepary.github.io/business_portfolio/sitemap.xml
+Sitemap: https://businesspartho.vercel.app/sitemap.xml
