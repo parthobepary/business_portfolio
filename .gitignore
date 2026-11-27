@@ -1,0 +1,22 @@
+# Nuxt / build
+.nuxt
+.output
+.data
+dist
+.nitro
+.cache
+
+# deps
+node_modules
+
+# env & local
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vscode
+.idea
+
+# Nuxt dev log
+dev.log
