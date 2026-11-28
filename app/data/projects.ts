@@ -30,7 +30,7 @@ export const projects: Project[] = [
     title: 'BD Funnel Builder SaaS',
     description:
       'Drag-and-drop website builder for eCommerce businesses, with a full CMS, CRM and automated order and courier workflows running on a microservice architecture.',
-    thumbnail: '',
+    thumbnail: '/images/projects/bd-funnel-builder.webp',
     technologies: ['Laravel', 'Node.js', 'Nuxt 3', 'Docker', 'MySQL'],
     category: 'SaaS',
     liveUrl: '',
@@ -48,7 +48,7 @@ export const projects: Project[] = [
     title: 'Coaching Manager',
     description:
       'Management system for coaching centres covering batches, student enrolment, attendance, fee collection and reporting, with role-based admin tooling.',
-    thumbnail: '',
+    thumbnail: '/images/projects/coaching-manager.webp',
     technologies: ['Laravel', 'Inertia.js', 'Vue 3', 'MySQL', 'Tailwind CSS'],
     category: 'Education',
     liveUrl: '',
@@ -62,7 +62,7 @@ export const projects: Project[] = [
     title: 'MCQ Boss',
     description:
       'Online MCQ and exam-preparation platform with question banks, timed mock tests and performance analytics, served by a fully typed NestJS API.',
-    thumbnail: '',
+    thumbnail: '/images/projects/mcq-boss.webp',
     technologies: ['Nuxt 3', 'NestJS', 'TypeScript', 'MongoDB'],
     category: 'Education',
     liveUrl: '',
@@ -76,7 +76,7 @@ export const projects: Project[] = [
     title: 'Admission Assistant',
     description:
       'Student admission guide platform helping applicants explore institutions and courses, check eligibility and follow the admission process step by step.',
-    thumbnail: '',
+    thumbnail: '/images/projects/admission-assistant.webp',
     technologies: ['Nuxt 3', 'Laravel', 'MySQL', 'Tailwind CSS'],
     category: 'Education',
     liveUrl: '',
@@ -90,7 +90,7 @@ export const projects: Project[] = [
     title: 'Online LMS Platform',
     description:
       'Learning management system for course delivery, exam modules, subscriptions and payments, with instructor and administrator tooling.',
-    thumbnail: '',
+    thumbnail: '/images/projects/online-lms.webp',
     technologies: ['Laravel', 'Nuxt.js', 'MySQL'],
     category: 'Education',
     liveUrl: '',
@@ -103,7 +103,7 @@ export const projects: Project[] = [
     title: 'OTA CRM System',
     description:
       'Customer relationship management system for the travel / OTA industry with real-time task tracking, event generation and review modules over WebSockets.',
-    thumbnail: '',
+    thumbnail: '/images/projects/ota-crm.webp',
     technologies: ['NestJS', 'Nuxt.js', 'Socket.IO', 'TypeScript'],
     category: 'CRM',
     liveUrl: '',
